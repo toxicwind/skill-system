@@ -1,0 +1,14 @@
+{
+  "name": "@toxicwind/skill-system",
+  "version": "0.1.0",
+  "description": "The estate's integrated main skill system — one loader, one frontmatter schema, one discovery, shared by tau and kappa. Feature-flag enabled: when 'integrated', both agents route ALL skill operations through this system and disable their original per-agent skill routes.",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": { "skill-system": "src/cli.ts" },
+  "scripts": {
+    "test": "bun test --coverage --coverage-reporter=lcov src/",
+    "gate": "bun scripts/coverage-gate.ts"
+  },
+  "dependencies": { "zod": "^4.6.7" },
+  "devDependencies": { "@types/bun": "^1.4.4" }
+}
