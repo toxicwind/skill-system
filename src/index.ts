@@ -1,7 +1,7 @@
 /**
  * index.ts — @toxicwind/skill-system entrypoint.
  *
- * The estate's integrated main skill system: one frontmatter schema, one
+ * The pens's integrated main skill system: one frontmatter schema, one
  * discovery, one validation gate — shared by tau and kappa. Feature-flag
  * enabled (flag.ts): "integrated" routes both agents through here and disables
  * their original per-agent skill routes; "legacy" keeps the originals.

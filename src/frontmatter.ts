@@ -29,7 +29,7 @@ export function parseFrontmatter(text: string): ParsedSkillFile | null {
   const m = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text)
   if (!m) return null
   // Minimal YAML subset: key: value lines (bools/strings/arrays). No full YAML
-  // dep — the estate's SKILL.md frontmatter is flat by convention.
+  // dep — the pens's SKILL.md frontmatter is flat by convention.
   const fm: Record<string, unknown> = {}
   for (const line of m[1].split("\n")) {
     const kv = /^([A-Za-z0-9_-]+):\s*(.*)$/.exec(line.trim())
