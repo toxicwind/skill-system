@@ -1,5 +1,5 @@
 {
-  "name": "@toxicwind/skill-system",
+  "name": "@geode/skill-system",
   "version": "0.1.0",
   "description": "The pens's integrated main skill system — one loader, one frontmatter schema, one discovery, shared by tau and kappa. Feature-flag enabled: when 'integrated', both agents route ALL skill operations through this system and disable their original per-agent skill routes.",
   "type": "module",
